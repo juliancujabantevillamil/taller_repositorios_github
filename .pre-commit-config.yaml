@@ -4,3 +4,4 @@ repos:
     hooks:
       - id: pretty-format-golang
         args: [ --autofix ]
+ # mock line
